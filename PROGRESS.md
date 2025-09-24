@@ -2,12 +2,10 @@
 
 ## Projeto 1: Task Manager
 
-### Lição 1 - Setup do projeto (Angular + Spring Boot)
-- [ ] Criar repositório Git
-- [ ] Estrutura inicial do frontend Angular
-- [ ] Estrutura inicial do backend Java Spring Boot
-- [ ] Configurar comunicação básica frontend ↔ backend
-- [ ] Rodar aplicação sem erros
-
-Próxima lição: Criar componente de tarefas e renderizar lista básica
+### Lição 1 - Setup do projeto (Angular)
+- [x] Criada pasta `frontend/`
+- [x] Criada pasta `backend/` (vazia)
+- [x] Criado projeto Angular `task-manager-frontend`
+- [x] Angular servindo localmente
+- [ ] Criar primeira tela de tarefas
 
